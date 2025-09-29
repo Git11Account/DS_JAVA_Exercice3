@@ -1,6 +1,12 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package com.mycompany.ds_java_exercice3;
+
 import java.util.ArrayList;
 import java.util.HashMap;
-import java.util.List;
+import java.util.*;
 
 /**
  *
@@ -34,6 +40,20 @@ public class Program {
         lecteursEmprunts.put("Bob", (ArrayList<Emprunt>) listeEmprunts2);
         lecteursEmprunts.put("Charlie", (ArrayList<Emprunt>) listeEmprunts3);
         
+        
+       
+        
     }
+    
+     public void empruntsLecteur(String nom){
+            if (!lecteursEmprunts.containsKey(nom)){
+                System.out.println("Le lecteur n'existe pas");
+                
+            }else{
+                for (String nom1 : lecteursEmprunts.keyValue()){
+                    System.out.println("Lecteur" + nom + "Emprunt : " + lecteursEmprunts.get(nom));
+                }
+            }
+        }
     
 }
